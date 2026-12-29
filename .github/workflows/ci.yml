@@ -1,0 +1,17 @@
+name: Build and test
+on: pull_request
+permissions:
+  contents: read
+
+jobs:
+  macOS:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: brew install xcodegen
+      - run: xcodegen
+      - run: xcodebuild -scheme CheckItGrammatically -destination 'platform=macOS' test
+      - run: xcodebuild -scheme CheckItGrammatically -configuration Release -destination 'generic/platform=macOS' build
