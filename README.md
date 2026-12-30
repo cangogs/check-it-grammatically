@@ -5,7 +5,7 @@
 <p align="center"><strong>An open source grammar checker for Mac, right in your menu bar.</strong></p>
 <p align="center">For anyone writing short emails, Slack messages, social posts or quick replies.</p>
 <p align="center">
-  <a href="https://github.com/cangogs/check-it-grammatically/archive/refs/heads/main.zip">Download source</a> &nbsp;
+  <a href="#download">Download</a> &nbsp;
   <a href="#how-it-works">How it works</a> &nbsp;
   <a href="#privacy">Privacy</a> &nbsp;
   <a href="#building-from-source">Build</a>
@@ -13,6 +13,20 @@
 <p align="center">
   <img src="docs/check-an-email.gif" width="540" alt="Pasting a short email, reviewing two grammar corrections in Changes and pressing Return to copy">
 </p>
+
+## Download
+
+**[Download Check it Grammatically for Mac](https://github.com/cangogs/check-it-grammatically/releases/latest/download/CheckItGrammatically.zip)**
+
+Open the ZIP, drag **Check it Grammatically** to **Applications**, then launch it from there. The app is signed and notarized by Apple.
+
+Requires macOS 14 or later on Apple silicon or Intel. See [all releases](https://github.com/cangogs/check-it-grammatically/releases).
+
+Or install with Homebrew.
+
+```sh
+brew install --cask cangogs/tap/check-it-grammatically
+```
 
 ## How it works
 
@@ -79,9 +93,9 @@ Your key is stored in macOS Keychain. Each check sends your text to your chosen 
 
 ## Building from source
 
-There’s no Apple-signed download yet. You’ll need macOS 14 or later, Xcode 16.3 or newer and [Homebrew](https://brew.sh/) for the commands below.
+You’ll need macOS 14 or later, Xcode 16.3 or newer and [Homebrew](https://brew.sh/) for the commands below.
 
-Unzip the source and run these commands in the project folder.
+[Download the source](https://github.com/cangogs/check-it-grammatically/archive/refs/heads/main.zip), unzip it and run these commands in the project folder.
 
 ```sh
 brew install xcodegen
